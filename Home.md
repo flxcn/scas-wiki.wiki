@@ -5,20 +5,20 @@ The Small Claims Advisory Service is the only organization in Massachusetts that
 
 ## Table of Contents
 <table>
-<tr>Chapter 1: General Procedure</tr>
-<tr>Chapter 2: Collections</tr>
-<tr>Chapter 3: Landlord/Tenant Law</tr>
-<tr>Chapter 4: Home Improvement Law</tr>
-<tr>Chapter 5: Consumer Law</tr>
-<tr>Chapter 6: Auto Law</tr>
-<tr>Chapter 7: Personal Disputes</tr>
-<tr>Chapter 8: Credit/Debit Law</tr>
-<tr>Chapter 9: Wage Law</tr>
-<tr>Directory of Small Claims Courts</tr>
-<tr>Statute of Limitations</tr>
-<tr>Referrals</tr>
-<tr>Legal Research Page</tr>
-<tr>Online Resources for Clients</tr>
+<tr><td>Chapter 1: General Procedure</td></tr>
+<tr><td>Chapter 2: Collections</td></tr>
+<tr><td>Chapter 3: Landlord/Tenant Law</td></tr>
+<tr><td>Chapter 4: Home Improvement Law</td></tr>
+<tr><td>Chapter 5: Consumer Law</td></tr>
+<tr><td>Chapter 6: Auto Law</td></tr>
+<tr><td>Chapter 7: Personal Disputes</td></tr>
+<tr><td>Chapter 8: Credit/Debit Law</td></tr>
+<tr><td>Chapter 9: Wage Law</td></tr>
+<tr><td>Directory of Small Claims Courts</td></tr>
+<tr><td>Statute of Limitations</td></tr>
+<tr><td>Referrals</td></tr>
+<tr><td>Legal Research Page</td></tr>
+<tr><td>Online Resources for Clients</td></tr>
 </table>
 
 To suggest edits to the wiki, submit an edit suggestion by clicking on [this link](https://docs.google.com/forms/d/e/1FAIpQLScr7Z_wbxl7SLT_ILNWpmlAq3vdumgXvTL-_9VP-sZvFa5LEA/viewform?usp=sf_link).
