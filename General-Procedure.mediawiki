@@ -4,7 +4,7 @@ through this venue.
 
 This chapter will go through the basic procedure involved in settling a dispute. The chapters that follow will discuss, in greater detail, the laws most relevant to the cases we hear; however, the information in this chapter applies to all small claims disputes. Be sure to read carefully! And remember, small claims court is not the only option for resolving disputes involving less than $7000 – settlement through negotiation, mediation, or arbitration is often just as (if not more)effective. Be sure to remind callers of these options as well.
 
-<h1>Before Small Claims Court<h1>
+==Before Small Claims Court==
 
 '''Friendly Negotiation '''is the first step individuals should consider taking to resolve a dispute.
 Sometimes all it takes is a conversation to work out a mutually agreeable solution.
@@ -52,26 +52,23 @@ In short, a demand letter should be a concise statement of the plaintiff's side 
 
 For more information on how to write a demand letter, see [[The Demand Letter]]
 
-<h1>Filing a Claim</h1>
+==Filing a Claim==
 '''Filing a Small Claim''' is the next step. If the writer of a demand letter does not have his demands met within the span of time specified in the letter (again, 30 days* is a popular time window), he may go forward and file a claim in small claims court. Plaintiffs should hold onto a copy of the demand letter and also take note of any interactions between the two parties (attempted mediation, phone conversations, etc.), as these may be relevant later on.
 
 *The only time you '''have''' to use the full 30 days is in situations where you are suing for double/treble damages beyond the $7,000 small claims limit; otherwise the number of days is up to your own discretion.
-
-<h2>'''Who can Sue?'''</h2>
+==='''Who can Sue?'''===
 Any person of legal age may file a claim in his or her own name as plaintiff<ref>Standards of Judicial Practice 3:02</ref>. A parent or guardian can file a suit on behalf of a minor<ref>''The Attorney General's Guide to Small Claims Court'','' ''Massachusetts Attorney General's Office Website</ref>. Automobile damages must be sued for by the registered owner (not the driver, if there is a discrepancy between the two).
-
-<h2>'''Who to Sue?'''</h2>
+==='''Who to Sue?'''===
 It is very important that a plaintiff is suing the correct person.
 *If it is a personal dispute (i.e. not against a business of any sort), the person(s) who committed the action/broke the contract/failed to act is liable.
 *If he is suing a proprietorship, the single owner is liable.
 *If he is suing a partnership, then partners are liable.
 *For corporations, the person filing the claim must write down the name of the corporation. Clients should not list particular individuals unless they are suing them directly. A person can find the real legal name of the business by checking with the Secretary of the Commonwealth's Corporations Division.
-
-<h3>'''The long-arm statute of Massachusetts'''</h3>
+===='''The long-arm statute of Massachusetts'''====
 
 If a client is suing a person/corporation that is located '''out of state''', he may do so if the party being sued transacts any business in Massachusetts, contracts to supply services in Massachusetts, causes injury by doing something or failing to do something in Massachusetts,  has an interest in using or possessing real property in Massachusetts, or contracts to insure a person or property located in Massachusetts at the time of contracting. If the person/corporation has done something or failed to do something outside of the state of Massachusetts, he can still be sued in Massachusetts ''if'' his action (or failure to act) causes injury that occurs within Massachusetts ''or'' ''if'' he regularly solicits business or derives substantial revenue from goods used or services rendered in Massachusetts<ref>M.G.L. c. 223A, § 3</ref>. Otherwise, he cannot be sued in Massachusetts.
 
-<h2>'''Where to Sue?'''<h2>
+==='''Where to Sue?'''===
 There are five places a small claim can be filed:<ref>M.G.L. c. 218, § 21.</ref>
 *Where the plaintiff lives
 *Where the plaintiff works/has his business
