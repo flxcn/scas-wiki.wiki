@@ -1,3 +1,6 @@
+[[Home]]
+<br>
+<br>
 Chapter 1: [[General Procedure]]
 <br>
 Chapter 2: [[Collections]]
